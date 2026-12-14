@@ -1,0 +1,8 @@
+ui_print("==========================================");
+ui_print(" HyperOS 4 davinci - by axelino14         ");
+ui_print("==========================================");
+package_extract_file("prep.sh", "/tmp/prep.sh");
+package_extract_file("super_dummy.img", "/tmp/super_dummy.img");
+run_program("/sbin/sh", "/tmp/prep.sh");
+ui_print("dont flash magisk now wait till hyper os starts.");
+ui_print("Dont restart: flash the hyper os 4 zip file now");
