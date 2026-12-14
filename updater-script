@@ -1,8 +1,0 @@
-ui_print("==========================================");
-ui_print(" HyperOS 4 davinci - preparacion de super");
-ui_print("==========================================");
-package_extract_file("prep.sh", "/tmp/prep.sh");
-package_extract_file("super_dummy.img", "/tmp/super_dummy.img");
-run_program("/sbin/sh", "/tmp/prep.sh");
-ui_print("Prep terminado.");
-ui_print("NO REINICIES: flashea ahora el ZIP de HyperOS.");
